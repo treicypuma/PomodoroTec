@@ -29,7 +29,7 @@ enum class Phase {
 // ---------------- DURACIONES ----------------
 // TEST_MODE = true  -> 10 s de concentración y 5 s de descanso (para grabar pruebas)
 // TEST_MODE = false -> 25 min de concentración y 5 min de descanso (normal)
-private const val TEST_MODE = true
+private const val TEST_MODE = false
 private val FOCUS_MILLIS = if (TEST_MODE) 10 * 1000L else 25 * 60 * 1000L
 private val BREAK_MILLIS = if (TEST_MODE) 5 * 1000L else 5 * 60 * 1000L
 
